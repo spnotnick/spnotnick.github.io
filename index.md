@@ -22,9 +22,9 @@ As tokens reach the end they undergo one last normalization. After that, the val
 Sampling includes a few methods for picking the best token, and once the best token is picked it's sent to the output buffer and then passed back through the layers all over again for the next token generation.
 
 ## What I built and what I started from
-I built the RAG program that runs on top of the LLM Engine.
-I started by asking an llm to extract only what was necessary to run Satella-0.8B from llama.cpp and save it so that I could study the aritecture.
-Once I understood it better, I started building the program ontop of it.
+I built the RAG program that runs on top of the LLM engine. 
+I started by asking an LLM to extract only what was necessary to run Satella-0.8B from llama.cpp and save it so that I could study the architecture. 
+Once I understood it better, I started building the program on top of it.
 
 ## What went wrong and what I'd change
 I really didn't appreciate just how much math goes into LLM engines. It's almost entirely math,
