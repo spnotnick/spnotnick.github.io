@@ -30,7 +30,21 @@ Then, I built the RAG program ontop of it.
 ## What went wrong and what I'd change
 I really didn't appreciate just how much math goes into LLM engines. It's almost entirely math,
 most of the work was just spent trying to understand how tokens are modified and memorizing the layout of the layers.
+
+
 The RAG system was fairly simple, I had to learn what Zim was since I was expecting a simple json file for the wikipedia dataset.
 There's not much that I'd change, I learned a lot from this and it sparked some more ideas for personal projects that I can upload down the road.
 
 [See the code](https://github.com/spnotnick/satella-rag-capstone)
+
+## References
+
+[1] ggml-org, "llama.cpp: LLM inference in C/C++," GitHub repository. [Online]. Available: https://github.com/ggml-org/llama.cpp. Accessed: Dec. 16, 2026.
+
+[2] EphAsad, "SatellaRAG-0.8B," Hugging Face. [Online]. Available: https://huggingface.co/EphAsad/SatellaRAG-0.8B. Accessed: Dec. 16, 2026.
+
+[3] openZIM, "python-libzim," GitHub repository. [Online]. Available: https://github.com/openzim/python-libzim. Accessed: Dec. 16, 2026.
+
+[4] Wikipedia contributors, "Wikipedia, The Free Encyclopedia," ZIM archive, openZIM/Kiwix. Sample snapshot dated Mar. 19, 2026. [Online]. Available: https://lb.download.kiwix.org/zim/wikipedia/. Accessed: Dec. 16, 2026.
+
+[5] Anthropic, "Claude," large language model. Used to extract the Satella-0.8B inference code from llama.cpp, and for feedback and wording help on the README and write-up. [Online]. Available: https://claude.ai. Accessed: Dec. 16, 2026.
