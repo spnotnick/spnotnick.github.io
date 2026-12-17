@@ -23,8 +23,9 @@ Sampling includes a few methods for picking the best token, and once the best to
 
 ## What I built and what I started from
 I built the RAG program that runs on top of the LLM engine. 
-I started by asking an LLM to extract only what was necessary to run Satella-0.8B from llama.cpp and save it so that I could study the architecture. 
-Once I understood it better, I started building the program on top of it.
+I started by asking an LLM to extract only what was necessary to run Satella-0.8B from llama.cpp and save it so that I could study the architecture.
+I rebuilt the engine by following along with the generated version so that I could study the exact path data takes through the system.
+Then, I built the RAG program ontop of it.
 
 ## What went wrong and what I'd change
 I really didn't appreciate just how much math goes into LLM engines. It's almost entirely math,
